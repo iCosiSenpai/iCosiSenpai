@@ -2,6 +2,8 @@
 
 Sviluppo plugin **open source per [Jellyfin](https://jellyfin.org/)**, con un focus sugli anime.
 
+**[Entra nella Senpai's Clubroom su Discord](https://discord.gg/4jWhecrNgd)**: aiuto, novità e chiacchiere su tutti i miei progetti.
+
 ### 🧩 Progetti
 
 - **[KometaThemes](https://github.com/iCosiSenpai/KometaThemes)** — scarica automaticamente le sigle anime (opening & ending) da [animethemes.moe](https://animethemes.moe): matching multi-provider, multi-stagione, Theme Finder guidato.
