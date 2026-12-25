@@ -1,17 +1,17 @@
-## Ciao, sono iCosiSenpai 👋
+## Hi, I'm iCosiSenpai 👋
 
-Sviluppo plugin **open source per [Jellyfin](https://jellyfin.org/)**, con un focus sugli anime.
+I develop **open-source plugins for [Jellyfin](https://jellyfin.org/)**, with a focus on anime.
 
-**[Entra nella Senpai's Clubroom su Discord](https://discord.gg/4jWhecrNgd)**: aiuto, novità e chiacchiere su tutti i miei progetti.
+**[Join Senpai's Clubroom on Discord](https://discord.gg/4jWhecrNgd)** — get support, stay up to date, and chat about all my projects.
 
-### 🧩 Progetti
+### 🧩 Projects
 
-- **[KometaThemes](https://github.com/iCosiSenpai/KometaThemes)** — scarica automaticamente le sigle anime (opening & ending) da [animethemes.moe](https://animethemes.moe): matching multi-provider, multi-stagione, Theme Finder guidato.
-- **[AnimeClick Metadata](https://github.com/iCosiSenpai/jellyfin-plugin-animeclick)** — provider di metadati anime in italiano basato su AnimeClick.it.
+- **[KometaThemes](https://github.com/iCosiSenpai/KometaThemes)** — automatically downloads anime opening and ending themes from [animethemes.moe](https://animethemes.moe), featuring multi-provider matching, multi-season support, and a guided Theme Finder.
+- **[AnimeClick Metadata](https://github.com/iCosiSenpai/jellyfin-plugin-animeclick)** — an Italian-language anime metadata provider powered by AnimeClick.it.
 
-### ❤️ Supporta il mio lavoro
+### ❤️ Support My Work
 
-Se i miei plugin ti fanno risparmiare tempo, puoi offrirmi un caffè o fare una donazione:
+If my plugins save you time, consider buying me a coffee or making a donation to support my work:
 
 <p>
   <a href="https://www.buymeacoffee.com/iCosiSenpai"><img alt="Buy Me a Coffee" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="46"></a>
@@ -19,4 +19,4 @@ Se i miei plugin ti fanno risparmiare tempo, puoi offrirmi un caffè o fare una 
   <a href="https://www.paypal.com/donate/?hosted_button_id=5A4E26XC45GLQ"><img alt="Donate with PayPal" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"></a>
 </p>
 
-Grazie! 🙏
+Thank you for your support! 🙏
